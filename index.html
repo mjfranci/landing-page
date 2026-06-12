@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Francis — AI Engineer, XR Developer & Systems Builder</title>
+  <meta name="description" content="Personal portfolio of Michael Francis (mjfranci). Building autonomous agent workflows, biomedical engineering solutions, mixed reality applications, and deep learning models.">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Refined serif Fraunces & Clean sans Sora -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Film Grain SVG Noise Overlay -->
+  <div class="grain-container" aria-hidden="true">
+    <svg class="grain-overlay" xmlns="http://www.w3.org/2000/svg">
+      <filter id="noiseFilter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch" />
+        <feColorMatrix type="matrix" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.04 0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+    </svg>
+  </div>
+
+  <!-- Radial Glow Light Sources in Background -->
+  <div class="ambient-glow" id="ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow" id="ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="logo" id="logo-link">
+        <span class="logo-spark">✦</span> Michael Francis
+      </a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="catalyst.html" id="nav-catalyst-link" class="active">Catalyst Studio</a></li>
+          <li><a href="#about" id="nav-about">Philosophy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-card fade-in-on-load">
+        <span class="hero-spark" aria-hidden="true">✦</span>
+        <h1 class="hero-card-title">Michael Francis</h1>
+        <p class="hero-card-subtitle">Systems & Intelligence Builder</p>
+        <div class="hero-card-divider" aria-hidden="true"></div>
+        <p class="hero-card-tagline">
+          Engineering autonomous agent workflows to clear paths, light sparks, and move people forward.
+        </p>
+        <div class="hero-card-cta">
+          <a href="catalyst.html" class="cta-button" id="cta-enter-catalyst">Enter Catalyst Studio</a>
+        </div>
+        
+        <!-- Social Connections -->
+        <div class="social-links" style="margin-top: 2rem;">
+          <a href="https://github.com/mjfranci" target="_blank" rel="noopener" class="social-link" title="GitHub Profile" id="social-github">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a href="mailto:m.francis.net@gmail.com" class="social-link" title="Send Email" id="social-email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Philosophy / About Section -->
+    <section class="about-section reveal-on-scroll" id="about">
+      <div class="about-card-container">
+        <div class="about-card">
+          <span class="about-spark" aria-hidden="true">✦</span>
+          <h2 class="about-title">The Philosophy</h2>
+          <blockquote class="about-quote">
+            "I design software with the conviction that computing should amplify human capacity, not replace it. By offloading complex logic, automation, and scanning tasks to intelligent agents, we free ourselves to focus on the core issues that demand actual creative human reasoning. Every project here exists to turn friction into momentum."
+            <p>--<p>
+              Michael Francis — Developer & Systems Architect
+            </p></p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer class="site-footer">
+    <div class="footer-container" style="display: flex; justify-content: center; align-items: center; margin-bottom: 0;">
+      <p style="font-family: var(--font-sans); font-size: 0.95rem; color: var(--text-muted); text-align: center; letter-spacing: 0.05em; margin: 0;">
+        Catalyst, built to move people forward
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
