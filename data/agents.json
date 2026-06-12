@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Flow Guide",
+    "category": "Studio",
+    "description": "Helps you break through any creative block and get past the hump - from stuck to in-motion.",
+    "githubUrl": "https://github.com/mjfranci/flow-guide"
+  },
+  {
+    "name": "Digital Forge",
+    "category": "Studio",
+    "description": "Design your own digital waveforms and synth tools to feed straight into your MIDI workflow.",
+    "githubUrl": "https://github.com/mjfranci/digital-forge"
+  },
+  {
+    "name": "Deep Research",
+    "category": "Core",
+    "description": "Conducts PhD-level research on any topic, with rigor and depth you can trust.",
+    "githubUrl": "https://github.com/mjfranci/deep-research"
+  },
+  {
+    "name": "Quant Desk",
+    "category": "Core",
+    "description": "A full trading platform: live charting, custom indicators, Python strategy backtesting, paper trading, and a five-persona quant team.",
+    "githubUrl": "https://github.com/mjfranci/quant-desk"
+  },
+  {
+    "name": "Auto-ML",
+    "category": "Core",
+    "description": "Automated machine learning pipelines: hyperparameter search, feature extraction, and model ensemble compilation.",
+    "githubUrl": "https://github.com/mjfranci/auto-ml"
+  },
+  {
+    "name": "Founder's Path",
+    "category": "Venture",
+    "description": "Coaches first-time tech founders from raw idea all the way to market.",
+    "githubUrl": "https://github.com/mjfranci/founders-path"
+  },
+  {
+    "name": "Market Gap",
+    "category": "Venture",
+    "description": "Pinpoints the opening in any market using expert firm reports, trend data, and deep market research.",
+    "githubUrl": "https://github.com/mjfranci/market-gap"
+  }
+]

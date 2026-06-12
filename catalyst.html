@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalyst — The Spark Behind Great Work</title>
+  <meta name="description" content="Catalyst is a creative agent studio built to clear the path, light the spark, and take you from stuck to in-motion. Discover my Studio, Core, and Venture agents.">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Refined serif Fraunces & Clean sans Sora -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Film Grain SVG Noise Overlay -->
+  <div class="grain-container" aria-hidden="true">
+    <svg class="grain-overlay" xmlns="http://www.w3.org/2000/svg">
+      <filter id="noiseFilter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch" />
+        <feColorMatrix type="matrix" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.04 0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+    </svg>
+  </div>
+
+  <!-- Radial Glow Light Sources in Background -->
+  <div class="ambient-glow" id="ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow" id="ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" id="logo-link">
+        <span class="logo-spark">✦</span> Catalyst
+      </a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html" id="nav-home">Home</a></li>
+          <li><a href="#pillars" id="nav-pillars">Pillars</a></li>
+          <li><a href="#showcase" id="nav-showcase">Showcase</a></li>
+          <li><a href="#about" id="nav-about">Philosophy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-content">
+        <span class="hero-eyebrow fade-in-on-load">Creative Agent Studio</span>
+        <h1 class="hero-title fade-in-on-load">Catalyst</h1>
+        <p class="hero-tagline fade-in-on-load">The spark behind great work.</p>
+        <div class="hero-cta fade-in-on-load">
+          <a href="#showcase" class="cta-button" id="cta-explore">Explore Agents</a>
+          <a href="#about" class="cta-secondary" id="cta-philosophy">My Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. The Three Pillars Section -->
+    <section class="pillars-section reveal-on-scroll" id="pillars">
+      <div class="section-header">
+        <h2 class="section-title">The Three Pillars</h2>
+        <p class="section-subtitle">I design agents with distinct mindsets, shaped for the demands of the journey.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Pillar 1: Studio Agents -->
+        <article class="pillar-card studio-pillar" id="pillar-studio">
+          <div class="pillar-icon-wrapper">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="pillar-name">Studio Agents</h3>
+          <p class="pillar-tagline">Spark the creative work. Get past the hump and into the flow.</p>
+        </article>
+
+        <!-- Pillar 2: Core Agents -->
+        <article class="pillar-card core-pillar" id="pillar-core">
+          <div class="pillar-icon-wrapper">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="pillar-name">Core Agents</h3>
+          <p class="pillar-tagline">Precision and depth for the work that demands it.</p>
+        </article>
+
+        <!-- Pillar 3: Venture Agents -->
+        <article class="pillar-card venture-pillar" id="pillar-venture">
+          <div class="pillar-icon-wrapper">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="pillar-name">Venture Agents</h3>
+          <p class="pillar-tagline">Momentum for the people building and growing something real.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Agent Showcase Section -->
+    <section class="showcase-section reveal-on-scroll" id="showcase">
+      <div class="section-header">
+        <h2 class="section-title">The Showcase</h2>
+        <p class="section-subtitle">Meet my digital collaborators, engineered for high momentum.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filter-wrapper">
+        <div class="filter-buttons" role="tablist" aria-label="Filter agents by category">
+          <button class="filter-btn active" id="filter-all" role="tab" aria-selected="true" aria-controls="showcase-grid">All</button>
+          <button class="filter-btn" id="filter-studio" role="tab" aria-selected="false" aria-controls="showcase-grid">Studio</button>
+          <button class="filter-btn" id="filter-core" role="tab" aria-selected="false" aria-controls="showcase-grid">Core</button>
+          <button class="filter-btn" id="filter-venture" role="tab" aria-selected="false" aria-controls="showcase-grid">Venture</button>
+        </div>
+      </div>
+
+      <!-- Grid containing dynamically loaded agent cards -->
+      <div class="showcase-grid-container">
+        <div id="showcase-grid" class="showcase-grid" role="region" aria-live="polite">
+          <!-- Dynamically populated via catalyst.js -->
+          <div class="showcase-loading" id="showcase-loading">
+            <span class="spinner"></span> Loading agents...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About / Philosophy Section -->
+    <section class="about-section reveal-on-scroll" id="about">
+      <div class="about-card-container">
+        <div class="about-card">
+          <span class="about-spark" aria-hidden="true">✦</span>
+          <h2 class="about-title">My Philosophy</h2>
+          <blockquote class="about-quote">
+            I see the creation of agents as an event where we have been able to build an extension of our innate human abilities. What we give to it, it will give back to us. I build agents thinking about how I might teach someone so that they in turn can teach again. Every agent here exists to take someone from stuck to inspired, from idea to done. Whether creating, building, or innovating, the goals are all the same thing: cultivate the best work out of <strong>YOU</strong>. Because you get the hard parts done.
+            <p>--<p>
+              A catalyst doesn’t do the work. It makes the reaction happen.
+            </p></p>
+          </blockquote>
+          <p class="about-credit">
+            Philosophical concept created by <a href="https://www.youtube.com/@JEVanClief" target="_blank" rel="noopener" class="credit-link">Jake Clief</a>. Learn more about his vision on his <a href="https://www.youtube.com/@JEVanClief" target="_blank" rel="noopener" class="credit-link">YouTube Channel</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer class="site-footer">
+    <div class="footer-container" style="display: flex; justify-content: center; align-items: center; margin-bottom: 0;">
+      <p style="font-family: var(--font-sans); font-size: 0.95rem; color: var(--text-muted); text-align: center; letter-spacing: 0.05em; margin: 0;">
+        Catalyst, built to move people forward
+      </p>
+    </div>
+  </footer>
+
+  <script src="catalyst.js"></script>
+</body>
+</html>
